@@ -1,47 +1,7 @@
 {
-  "generated_at": "2026-11-28T10:22:43.208787+00:00",
+  "generated_at": "2026-11-28T18:55:06.502331+00:00",
   "window_hours": 48,
   "hours": [
-    {
-      "hour": "2026-11-26T11:00:00Z",
-      "requests": 2,
-      "unique_ip_count": 1
-    },
-    {
-      "hour": "2026-11-26T12:00:00Z",
-      "requests": 0,
-      "unique_ip_count": 0
-    },
-    {
-      "hour": "2026-11-26T13:00:00Z",
-      "requests": 4,
-      "unique_ip_count": 3
-    },
-    {
-      "hour": "2026-11-26T14:00:00Z",
-      "requests": 8,
-      "unique_ip_count": 4
-    },
-    {
-      "hour": "2026-11-26T15:00:00Z",
-      "requests": 1,
-      "unique_ip_count": 1
-    },
-    {
-      "hour": "2026-11-26T16:00:00Z",
-      "requests": 2,
-      "unique_ip_count": 1
-    },
-    {
-      "hour": "2026-11-26T17:00:00Z",
-      "requests": 2,
-      "unique_ip_count": 1
-    },
-    {
-      "hour": "2026-11-26T18:00:00Z",
-      "requests": 3,
-      "unique_ip_count": 2
-    },
     {
       "hour": "2026-11-26T19:00:00Z",
       "requests": 4,
@@ -239,8 +199,48 @@
     },
     {
       "hour": "2026-11-28T10:00:00Z",
+      "requests": 5,
+      "unique_ip_count": 2
+    },
+    {
+      "hour": "2026-11-28T11:00:00Z",
       "requests": 3,
-      "unique_ip_count": 1
+      "unique_ip_count": 3
+    },
+    {
+      "hour": "2026-11-28T12:00:00Z",
+      "requests": 3,
+      "unique_ip_count": 3
+    },
+    {
+      "hour": "2026-11-28T13:00:00Z",
+      "requests": 4,
+      "unique_ip_count": 3
+    },
+    {
+      "hour": "2026-11-28T14:00:00Z",
+      "requests": 0,
+      "unique_ip_count": 0
+    },
+    {
+      "hour": "2026-11-28T15:00:00Z",
+      "requests": 121,
+      "unique_ip_count": 5
+    },
+    {
+      "hour": "2026-11-28T16:00:00Z",
+      "requests": 1279,
+      "unique_ip_count": 3
+    },
+    {
+      "hour": "2026-11-28T17:00:00Z",
+      "requests": 3,
+      "unique_ip_count": 2
+    },
+    {
+      "hour": "2026-11-28T18:00:00Z",
+      "requests": 14,
+      "unique_ip_count": 2
     }
   ]
 }

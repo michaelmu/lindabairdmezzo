@@ -1,120 +1,120 @@
 {
-  "generated_at": "2026-11-28T10:22:50.277027+00:00",
+  "generated_at": "2026-11-28T18:55:12.157391+00:00",
   "window_days": 30,
   "device_types": [
     {
       "label": "Desktop",
-      "requests": 10992,
-      "unique_ip_count": 950
+      "requests": 12297,
+      "unique_ip_count": 954
     },
     {
       "label": "Unknown",
-      "requests": 3593,
-      "unique_ip_count": 34
+      "requests": 3679,
+      "unique_ip_count": 35
     },
     {
       "label": "Mobile",
-      "requests": 1154,
-      "unique_ip_count": 275
+      "requests": 1170,
+      "unique_ip_count": 278
     },
     {
       "label": "Bots",
-      "requests": 762,
-      "unique_ip_count": 302
+      "requests": 772,
+      "unique_ip_count": 308
     },
     {
       "label": "Tablet",
-      "requests": 117,
-      "unique_ip_count": 25
+      "requests": 129,
+      "unique_ip_count": 26
     }
   ],
   "browsers": [
     {
       "label": "Chrome",
-      "requests": 7131,
-      "unique_ip_count": 691
+      "requests": 7891,
+      "unique_ip_count": 695
     },
     {
       "label": "Unknown",
-      "requests": 3593,
-      "unique_ip_count": 34
+      "requests": 3679,
+      "unique_ip_count": 35
     },
     {
       "label": "Firefox",
-      "requests": 2050,
-      "unique_ip_count": 95
+      "requests": 2476,
+      "unique_ip_count": 96
     },
     {
       "label": "Other",
-      "requests": 1295,
-      "unique_ip_count": 213
+      "requests": 1336,
+      "unique_ip_count": 214
     },
     {
       "label": "Safari",
-      "requests": 929,
-      "unique_ip_count": 261
+      "requests": 937,
+      "unique_ip_count": 264
     },
     {
       "label": "Bots",
-      "requests": 762,
-      "unique_ip_count": 302
+      "requests": 772,
+      "unique_ip_count": 308
     },
     {
       "label": "Opera",
-      "requests": 460,
-      "unique_ip_count": 33
+      "requests": 554,
+      "unique_ip_count": 34
     },
     {
       "label": "Edge",
-      "requests": 311,
-      "unique_ip_count": 82
+      "requests": 314,
+      "unique_ip_count": 83
     },
     {
       "label": "Samsung Internet",
-      "requests": 87,
-      "unique_ip_count": 15
+      "requests": 88,
+      "unique_ip_count": 16
     }
   ],
   "operating_systems": [
     {
       "label": "Windows",
-      "requests": 7247,
-      "unique_ip_count": 465
+      "requests": 8250,
+      "unique_ip_count": 468
     },
     {
       "label": "Unknown",
-      "requests": 3593,
-      "unique_ip_count": 34
+      "requests": 3679,
+      "unique_ip_count": 35
     },
     {
       "label": "macOS",
-      "requests": 1374,
-      "unique_ip_count": 190
-    },
-    {
-      "label": "Other",
-      "requests": 1223,
-      "unique_ip_count": 256
+      "requests": 1513,
+      "unique_ip_count": 192
     },
     {
       "label": "Linux",
-      "requests": 1139,
+      "requests": 1300,
       "unique_ip_count": 128
     },
     {
+      "label": "Other",
+      "requests": 1225,
+      "unique_ip_count": 257
+    },
+    {
       "label": "Bots",
-      "requests": 762,
-      "unique_ip_count": 302
+      "requests": 772,
+      "unique_ip_count": 308
     },
     {
       "label": "Android",
-      "requests": 696,
-      "unique_ip_count": 81
+      "requests": 718,
+      "unique_ip_count": 83
     },
     {
       "label": "iOS",
-      "requests": 575,
-      "unique_ip_count": 235
+      "requests": 581,
+      "unique_ip_count": 238
     },
     {
       "label": "ChromeOS",
@@ -125,18 +125,18 @@
   "referrers": [
     {
       "label": "Direct / Unknown",
-      "requests": 14405,
-      "unique_ip_count": 1241
+      "requests": 15811,
+      "unique_ip_count": 1253
     },
     {
       "label": "Internal navigation",
-      "requests": 1352,
-      "unique_ip_count": 438
+      "requests": 1362,
+      "unique_ip_count": 442
     },
     {
       "label": "google.com",
-      "requests": 382,
-      "unique_ip_count": 33
+      "requests": 395,
+      "unique_ip_count": 35
     },
     {
       "label": "duckduckgo.com",
