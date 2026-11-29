@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-11-29T00:35:46.001944+00:00",
+  "generated_at": "2026-11-29T08:43:21.945595+00:00",
   "window_days": 30,
   "pages": [
     {
       "path": "/",
-      "requests": 3478
+      "requests": 3500
     },
     {
       "path": "/wp-content/plugins/hellopress/wp_filemanager.php",
-      "requests": 51
-    },
-    {
-      "path": "/blog/",
-      "requests": 46
+      "requests": 52
     },
     {
       "path": "/this_is_a_new_hello_world.php",
+      "requests": 47
+    },
+    {
+      "path": "/blog/",
       "requests": 46
     },
     {
