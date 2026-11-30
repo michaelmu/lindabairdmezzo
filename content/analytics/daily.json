@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:08:52.472206+00:00",
+  "generated_at": "2026-11-30T08:14:28.076474+00:00",
   "window_days": 180,
   "days": [
     {
@@ -1081,6 +1081,12 @@
       "requests": 465,
       "unique_ip_count": 48,
       "bytes_served": 1354491
+    },
+    {
+      "date": "2026-11-30",
+      "requests": 25,
+      "unique_ip_count": 16,
+      "bytes_served": 466495
     }
   ]
 }
