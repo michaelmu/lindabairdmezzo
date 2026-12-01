@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-11-30T21:25:14.779936+00:00",
+  "generated_at": "2026-12-01T10:52:03.524562+00:00",
   "items": [
     {
       "period": "today",
       "label": "Today",
-      "requests": 427,
-      "unique_ip_count": 53,
-      "bytes_served": 1348300
+      "requests": 41,
+      "unique_ip_count": 20,
+      "bytes_served": 763356
     },
     {
       "period": "last_7_days",
       "label": "Last 7 Days",
-      "requests": 5223,
-      "unique_ip_count": 409,
-      "bytes_served": 13246494
+      "requests": 5021,
+      "unique_ip_count": 384,
+      "bytes_served": 12614168
     },
     {
       "period": "last_30_days",
       "label": "Last 30 Days",
-      "requests": 18731,
-      "unique_ip_count": 1483,
-      "bytes_served": 58539020
+      "requests": 18551,
+      "unique_ip_count": 1466,
+      "bytes_served": 57694301
     }
   ]
 }
