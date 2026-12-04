@@ -1,120 +1,120 @@
 {
-  "generated_at": "2026-12-03T11:30:38.536258+00:00",
+  "generated_at": "2026-12-04T07:53:49.855643+00:00",
   "window_days": 30,
   "device_types": [
     {
       "label": "Desktop",
-      "requests": 11896,
-      "unique_ip_count": 868
+      "requests": 11692,
+      "unique_ip_count": 857
     },
     {
       "label": "Unknown",
-      "requests": 3705,
-      "unique_ip_count": 37
+      "requests": 3702,
+      "unique_ip_count": 36
     },
     {
       "label": "Mobile",
-      "requests": 1117,
-      "unique_ip_count": 269
+      "requests": 1080,
+      "unique_ip_count": 267
     },
     {
       "label": "Bots",
-      "requests": 738,
-      "unique_ip_count": 304
+      "requests": 594,
+      "unique_ip_count": 309
     },
     {
       "label": "Tablet",
-      "requests": 134,
-      "unique_ip_count": 27
+      "requests": 132,
+      "unique_ip_count": 26
     }
   ],
   "browsers": [
     {
       "label": "Chrome",
-      "requests": 7583,
-      "unique_ip_count": 656
+      "requests": 7470,
+      "unique_ip_count": 645
     },
     {
       "label": "Unknown",
-      "requests": 3705,
-      "unique_ip_count": 37
+      "requests": 3702,
+      "unique_ip_count": 36
     },
     {
       "label": "Firefox",
-      "requests": 2434,
-      "unique_ip_count": 87
+      "requests": 2401,
+      "unique_ip_count": 86
     },
     {
       "label": "Other",
-      "requests": 1253,
-      "unique_ip_count": 168
+      "requests": 1219,
+      "unique_ip_count": 170
     },
     {
       "label": "Safari",
-      "requests": 901,
-      "unique_ip_count": 260
+      "requests": 859,
+      "unique_ip_count": 254
     },
     {
       "label": "Bots",
-      "requests": 738,
-      "unique_ip_count": 304
+      "requests": 594,
+      "unique_ip_count": 309
     },
     {
       "label": "Opera",
-      "requests": 576,
-      "unique_ip_count": 39
+      "requests": 577,
+      "unique_ip_count": 41
     },
     {
       "label": "Edge",
-      "requests": 315,
-      "unique_ip_count": 79
+      "requests": 294,
+      "unique_ip_count": 76
     },
     {
       "label": "Samsung Internet",
-      "requests": 85,
-      "unique_ip_count": 14
+      "requests": 84,
+      "unique_ip_count": 13
     }
   ],
   "operating_systems": [
     {
       "label": "Windows",
-      "requests": 8054,
-      "unique_ip_count": 446
+      "requests": 7988,
+      "unique_ip_count": 439
     },
     {
       "label": "Unknown",
-      "requests": 3705,
-      "unique_ip_count": 37
+      "requests": 3702,
+      "unique_ip_count": 36
     },
     {
       "label": "macOS",
-      "requests": 1442,
-      "unique_ip_count": 185
+      "requests": 1361,
+      "unique_ip_count": 176
     },
     {
       "label": "Linux",
-      "requests": 1258,
-      "unique_ip_count": 125
+      "requests": 1228,
+      "unique_ip_count": 123
     },
     {
       "label": "Other",
-      "requests": 1130,
-      "unique_ip_count": 204
-    },
-    {
-      "label": "Bots",
-      "requests": 738,
-      "unique_ip_count": 304
+      "requests": 1103,
+      "unique_ip_count": 208
     },
     {
       "label": "Android",
-      "requests": 687,
+      "requests": 656,
       "unique_ip_count": 81
     },
     {
+      "label": "Bots",
+      "requests": 594,
+      "unique_ip_count": 309
+    },
+    {
       "label": "iOS",
-      "requests": 564,
-      "unique_ip_count": 231
+      "requests": 556,
+      "unique_ip_count": 228
     },
     {
       "label": "ChromeOS",
@@ -125,18 +125,18 @@
   "referrers": [
     {
       "label": "Direct / Unknown",
-      "requests": 15392,
-      "unique_ip_count": 1181
+      "requests": 15036,
+      "unique_ip_count": 1182
     },
     {
       "label": "Internal navigation",
-      "requests": 1283,
-      "unique_ip_count": 419
+      "requests": 1251,
+      "unique_ip_count": 416
     },
     {
       "label": "google.com",
-      "requests": 400,
-      "unique_ip_count": 39
+      "requests": 398,
+      "unique_ip_count": 38
     },
     {
       "label": "binance.com",
