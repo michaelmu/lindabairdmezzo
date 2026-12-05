@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T07:41:13.175358+00:00",
+  "generated_at": "2026-12-05T17:11:36.544127+00:00",
   "window_days": 30,
   "pages": [
     {
       "path": "/",
-      "requests": 3072
+      "requests": 3112
     },
     {
       "path": "/wp-content/plugins/hellopress/wp_filemanager.php",
@@ -47,8 +47,8 @@
       "requests": 25
     },
     {
-      "path": "/alfa.php",
-      "requests": 23
+      "path": "/wp-login.php",
+      "requests": 24
     }
   ]
 }

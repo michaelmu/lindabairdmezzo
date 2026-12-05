@@ -1,57 +1,7 @@
 {
-  "generated_at": "2026-12-05T07:41:07.311737+00:00",
+  "generated_at": "2026-12-05T17:11:31.665225+00:00",
   "window_hours": 48,
   "hours": [
-    {
-      "hour": "2026-12-03T08:00:00Z",
-      "requests": 4,
-      "unique_ip_count": 3
-    },
-    {
-      "hour": "2026-12-03T09:00:00Z",
-      "requests": 6,
-      "unique_ip_count": 2
-    },
-    {
-      "hour": "2026-12-03T10:00:00Z",
-      "requests": 2,
-      "unique_ip_count": 2
-    },
-    {
-      "hour": "2026-12-03T11:00:00Z",
-      "requests": 5,
-      "unique_ip_count": 1
-    },
-    {
-      "hour": "2026-12-03T12:00:00Z",
-      "requests": 7,
-      "unique_ip_count": 4
-    },
-    {
-      "hour": "2026-12-03T13:00:00Z",
-      "requests": 6,
-      "unique_ip_count": 4
-    },
-    {
-      "hour": "2026-12-03T14:00:00Z",
-      "requests": 5,
-      "unique_ip_count": 3
-    },
-    {
-      "hour": "2026-12-03T15:00:00Z",
-      "requests": 2,
-      "unique_ip_count": 1
-    },
-    {
-      "hour": "2026-12-03T16:00:00Z",
-      "requests": 1,
-      "unique_ip_count": 1
-    },
-    {
-      "hour": "2026-12-03T17:00:00Z",
-      "requests": 11,
-      "unique_ip_count": 4
-    },
     {
       "hour": "2026-12-03T18:00:00Z",
       "requests": 1,
@@ -239,6 +189,56 @@
     },
     {
       "hour": "2026-12-05T07:00:00Z",
+      "requests": 0,
+      "unique_ip_count": 0
+    },
+    {
+      "hour": "2026-12-05T08:00:00Z",
+      "requests": 4,
+      "unique_ip_count": 2
+    },
+    {
+      "hour": "2026-12-05T09:00:00Z",
+      "requests": 8,
+      "unique_ip_count": 3
+    },
+    {
+      "hour": "2026-12-05T10:00:00Z",
+      "requests": 0,
+      "unique_ip_count": 0
+    },
+    {
+      "hour": "2026-12-05T11:00:00Z",
+      "requests": 10,
+      "unique_ip_count": 4
+    },
+    {
+      "hour": "2026-12-05T12:00:00Z",
+      "requests": 4,
+      "unique_ip_count": 4
+    },
+    {
+      "hour": "2026-12-05T13:00:00Z",
+      "requests": 7,
+      "unique_ip_count": 2
+    },
+    {
+      "hour": "2026-12-05T14:00:00Z",
+      "requests": 2,
+      "unique_ip_count": 1
+    },
+    {
+      "hour": "2026-12-05T15:00:00Z",
+      "requests": 5,
+      "unique_ip_count": 3
+    },
+    {
+      "hour": "2026-12-05T16:00:00Z",
+      "requests": 6,
+      "unique_ip_count": 5
+    },
+    {
+      "hour": "2026-12-05T17:00:00Z",
       "requests": 0,
       "unique_ip_count": 0
     }
