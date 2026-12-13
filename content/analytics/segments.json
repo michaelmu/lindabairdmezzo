@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T07:42:24.579763+00:00",
+  "generated_at": "2026-12-13T00:04:18.022705+00:00",
   "window_days": 30,
   "device_types": [
     {
       "label": "Desktop",
-      "requests": 10242,
-      "unique_ip_count": 784
+      "requests": 9306,
+      "unique_ip_count": 768
     },
     {
       "label": "Unknown",
@@ -14,25 +14,25 @@
     },
     {
       "label": "Mobile",
-      "requests": 864,
-      "unique_ip_count": 261
+      "requests": 760,
+      "unique_ip_count": 252
     },
     {
       "label": "Bots",
-      "requests": 624,
-      "unique_ip_count": 313
+      "requests": 612,
+      "unique_ip_count": 305
     },
     {
       "label": "Tablet",
-      "requests": 99,
+      "requests": 103,
       "unique_ip_count": 19
     }
   ],
   "browsers": [
     {
       "label": "Chrome",
-      "requests": 7060,
-      "unique_ip_count": 612
+      "requests": 6062,
+      "unique_ip_count": 604
     },
     {
       "label": "Unknown",
@@ -41,45 +41,45 @@
     },
     {
       "label": "Firefox",
-      "requests": 2003,
-      "unique_ip_count": 81
-    },
-    {
-      "label": "Safari",
-      "requests": 714,
-      "unique_ip_count": 250
-    },
-    {
-      "label": "Bots",
-      "requests": 624,
-      "unique_ip_count": 313
-    },
-    {
-      "label": "Other",
-      "requests": 547,
-      "unique_ip_count": 128
-    },
-    {
-      "label": "Opera",
-      "requests": 543,
-      "unique_ip_count": 44
-    },
-    {
-      "label": "Edge",
-      "requests": 322,
+      "requests": 2002,
       "unique_ip_count": 80
     },
     {
+      "label": "Safari",
+      "requests": 705,
+      "unique_ip_count": 247
+    },
+    {
+      "label": "Bots",
+      "requests": 612,
+      "unique_ip_count": 305
+    },
+    {
+      "label": "Opera",
+      "requests": 544,
+      "unique_ip_count": 42
+    },
+    {
+      "label": "Other",
+      "requests": 531,
+      "unique_ip_count": 120
+    },
+    {
+      "label": "Edge",
+      "requests": 310,
+      "unique_ip_count": 75
+    },
+    {
       "label": "Samsung Internet",
-      "requests": 16,
-      "unique_ip_count": 10
+      "requests": 15,
+      "unique_ip_count": 9
     }
   ],
   "operating_systems": [
     {
       "label": "Windows",
-      "requests": 7316,
-      "unique_ip_count": 431
+      "requests": 6419,
+      "unique_ip_count": 427
     },
     {
       "label": "Unknown",
@@ -88,33 +88,33 @@
     },
     {
       "label": "Linux",
-      "requests": 1307,
-      "unique_ip_count": 123
+      "requests": 1302,
+      "unique_ip_count": 120
     },
     {
       "label": "macOS",
-      "requests": 1186,
-      "unique_ip_count": 161
+      "requests": 1162,
+      "unique_ip_count": 158
     },
     {
       "label": "Bots",
-      "requests": 624,
-      "unique_ip_count": 313
-    },
-    {
-      "label": "Android",
-      "requests": 489,
-      "unique_ip_count": 80
+      "requests": 612,
+      "unique_ip_count": 305
     },
     {
       "label": "iOS",
-      "requests": 474,
-      "unique_ip_count": 218
+      "requests": 467,
+      "unique_ip_count": 215
     },
     {
       "label": "Other",
-      "requests": 415,
-      "unique_ip_count": 157
+      "requests": 405,
+      "unique_ip_count": 150
+    },
+    {
+      "label": "Android",
+      "requests": 396,
+      "unique_ip_count": 73
     },
     {
       "label": "ChromeOS",
@@ -125,13 +125,13 @@
   "referrers": [
     {
       "label": "Direct / Unknown",
-      "requests": 13506,
-      "unique_ip_count": 1080
+      "requests": 12560,
+      "unique_ip_count": 1056
     },
     {
       "label": "Internal navigation",
-      "requests": 1212,
-      "unique_ip_count": 409
+      "requests": 1203,
+      "unique_ip_count": 399
     },
     {
       "label": "binance.com",
@@ -140,18 +140,13 @@
     },
     {
       "label": "google.com",
-      "requests": 202,
-      "unique_ip_count": 45
+      "requests": 113,
+      "unique_ip_count": 42
     },
     {
       "label": "operavoicebodywork.com",
       "requests": 26,
       "unique_ip_count": 26
-    },
-    {
-      "label": "facebook.com",
-      "requests": 4,
-      "unique_ip_count": 4
     },
     {
       "label": "johnbologni.com",
@@ -161,6 +156,11 @@
     {
       "label": "sacramentochoral.com",
       "requests": 3,
+      "unique_ip_count": 2
+    },
+    {
+      "label": "facebook.com",
+      "requests": 2,
       "unique_ip_count": 2
     }
   ]
