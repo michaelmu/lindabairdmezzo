@@ -1,73 +1,73 @@
 {
-  "generated_at": "2026-12-13T13:24:09.392602+00:00",
+  "generated_at": "2026-12-14T05:02:12.410978+00:00",
   "window_days": 30,
   "device_types": [
     {
       "label": "Desktop",
-      "requests": 9343,
-      "unique_ip_count": 789
+      "requests": 9182,
+      "unique_ip_count": 780
     },
     {
       "label": "Unknown",
-      "requests": 3455,
-      "unique_ip_count": 36
+      "requests": 3450,
+      "unique_ip_count": 35
     },
     {
       "label": "Mobile",
-      "requests": 767,
-      "unique_ip_count": 255
+      "requests": 770,
+      "unique_ip_count": 258
     },
     {
       "label": "Bots",
-      "requests": 626,
-      "unique_ip_count": 312
+      "requests": 644,
+      "unique_ip_count": 307
     },
     {
       "label": "Tablet",
-      "requests": 103,
-      "unique_ip_count": 19
+      "requests": 104,
+      "unique_ip_count": 20
     }
   ],
   "browsers": [
     {
       "label": "Chrome",
-      "requests": 6086,
-      "unique_ip_count": 618
+      "requests": 6011,
+      "unique_ip_count": 608
     },
     {
       "label": "Unknown",
-      "requests": 3455,
-      "unique_ip_count": 36
+      "requests": 3450,
+      "unique_ip_count": 35
     },
     {
       "label": "Firefox",
-      "requests": 2003,
-      "unique_ip_count": 81
-    },
-    {
-      "label": "Safari",
-      "requests": 712,
-      "unique_ip_count": 250
+      "requests": 2008,
+      "unique_ip_count": 85
     },
     {
       "label": "Bots",
-      "requests": 626,
-      "unique_ip_count": 312
+      "requests": 644,
+      "unique_ip_count": 307
+    },
+    {
+      "label": "Safari",
+      "requests": 636,
+      "unique_ip_count": 251
     },
     {
       "label": "Opera",
-      "requests": 546,
-      "unique_ip_count": 42
+      "requests": 545,
+      "unique_ip_count": 41
     },
     {
       "label": "Other",
-      "requests": 538,
-      "unique_ip_count": 125
+      "requests": 529,
+      "unique_ip_count": 121
     },
     {
       "label": "Edge",
-      "requests": 313,
-      "unique_ip_count": 76
+      "requests": 312,
+      "unique_ip_count": 79
     },
     {
       "label": "Samsung Internet",
@@ -78,43 +78,43 @@
   "operating_systems": [
     {
       "label": "Windows",
-      "requests": 6442,
-      "unique_ip_count": 437
+      "requests": 6382,
+      "unique_ip_count": 435
     },
     {
       "label": "Unknown",
-      "requests": 3455,
-      "unique_ip_count": 36
+      "requests": 3450,
+      "unique_ip_count": 35
     },
     {
       "label": "Linux",
-      "requests": 1303,
-      "unique_ip_count": 121
+      "requests": 1296,
+      "unique_ip_count": 120
     },
     {
       "label": "macOS",
-      "requests": 1167,
-      "unique_ip_count": 162
+      "requests": 1090,
+      "unique_ip_count": 161
     },
     {
       "label": "Bots",
-      "requests": 626,
-      "unique_ip_count": 312
+      "requests": 644,
+      "unique_ip_count": 307
     },
     {
       "label": "iOS",
-      "requests": 473,
-      "unique_ip_count": 217
-    },
-    {
-      "label": "Other",
-      "requests": 413,
-      "unique_ip_count": 156
+      "requests": 471,
+      "unique_ip_count": 220
     },
     {
       "label": "Android",
-      "requests": 397,
+      "requests": 403,
       "unique_ip_count": 74
+    },
+    {
+      "label": "Other",
+      "requests": 396,
+      "unique_ip_count": 151
     },
     {
       "label": "ChromeOS",
@@ -125,13 +125,13 @@
   "referrers": [
     {
       "label": "Direct / Unknown",
-      "requests": 12599,
-      "unique_ip_count": 1083
+      "requests": 12469,
+      "unique_ip_count": 1070
     },
     {
       "label": "Internal navigation",
-      "requests": 1221,
-      "unique_ip_count": 404
+      "requests": 1204,
+      "unique_ip_count": 399
     },
     {
       "label": "binance.com",
@@ -140,8 +140,8 @@
     },
     {
       "label": "google.com",
-      "requests": 114,
-      "unique_ip_count": 43
+      "requests": 116,
+      "unique_ip_count": 44
     },
     {
       "label": "operavoicebodywork.com",
