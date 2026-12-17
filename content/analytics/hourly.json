@@ -1,27 +1,7 @@
 {
-  "generated_at": "2026-12-17T19:44:10.418541+00:00",
+  "generated_at": "2026-12-17T23:37:18.524454+00:00",
   "window_hours": 48,
   "hours": [
-    {
-      "hour": "2026-12-15T20:00:00Z",
-      "requests": 3,
-      "unique_ip_count": 3
-    },
-    {
-      "hour": "2026-12-15T21:00:00Z",
-      "requests": 0,
-      "unique_ip_count": 0
-    },
-    {
-      "hour": "2026-12-15T22:00:00Z",
-      "requests": 3,
-      "unique_ip_count": 2
-    },
-    {
-      "hour": "2026-12-15T23:00:00Z",
-      "requests": 5,
-      "unique_ip_count": 3
-    },
     {
       "hour": "2026-12-16T00:00:00Z",
       "requests": 7,
@@ -241,6 +221,26 @@
       "hour": "2026-12-17T19:00:00Z",
       "requests": 0,
       "unique_ip_count": 0
+    },
+    {
+      "hour": "2026-12-17T20:00:00Z",
+      "requests": 64,
+      "unique_ip_count": 8
+    },
+    {
+      "hour": "2026-12-17T21:00:00Z",
+      "requests": 1,
+      "unique_ip_count": 1
+    },
+    {
+      "hour": "2026-12-17T22:00:00Z",
+      "requests": 0,
+      "unique_ip_count": 0
+    },
+    {
+      "hour": "2026-12-17T23:00:00Z",
+      "requests": 7,
+      "unique_ip_count": 5
     }
   ]
 }
