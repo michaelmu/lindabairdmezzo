@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T19:19:23.640362+00:00",
+  "generated_at": "2026-12-20T23:31:18.457519+00:00",
   "window_days": 30,
   "device_types": [
     {
       "label": "Desktop",
-      "requests": 8123,
-      "unique_ip_count": 831
+      "requests": 8133,
+      "unique_ip_count": 835
     },
     {
       "label": "Unknown",
@@ -14,13 +14,13 @@
     },
     {
       "label": "Mobile",
-      "requests": 793,
+      "requests": 794,
       "unique_ip_count": 262
     },
     {
       "label": "Bots",
-      "requests": 630,
-      "unique_ip_count": 306
+      "requests": 635,
+      "unique_ip_count": 310
     },
     {
       "label": "Tablet",
@@ -31,7 +31,7 @@
   "browsers": [
     {
       "label": "Chrome",
-      "requests": 5629,
+      "requests": 5631,
       "unique_ip_count": 644
     },
     {
@@ -41,23 +41,23 @@
     },
     {
       "label": "Firefox",
-      "requests": 1597,
-      "unique_ip_count": 89
+      "requests": 1601,
+      "unique_ip_count": 93
     },
     {
       "label": "Bots",
-      "requests": 630,
-      "unique_ip_count": 306
+      "requests": 635,
+      "unique_ip_count": 310
     },
     {
       "label": "Safari",
-      "requests": 609,
+      "requests": 610,
       "unique_ip_count": 250
     },
     {
       "label": "Opera",
-      "requests": 441,
-      "unique_ip_count": 43
+      "requests": 443,
+      "unique_ip_count": 44
     },
     {
       "label": "Other",
@@ -66,8 +66,8 @@
     },
     {
       "label": "Edge",
-      "requests": 304,
-      "unique_ip_count": 87
+      "requests": 306,
+      "unique_ip_count": 88
     },
     {
       "label": "Samsung Internet",
@@ -78,8 +78,8 @@
   "operating_systems": [
     {
       "label": "Windows",
-      "requests": 5656,
-      "unique_ip_count": 476
+      "requests": 5665,
+      "unique_ip_count": 480
     },
     {
       "label": "Unknown",
@@ -93,17 +93,17 @@
     },
     {
       "label": "Linux",
-      "requests": 1002,
-      "unique_ip_count": 114
+      "requests": 1003,
+      "unique_ip_count": 115
     },
     {
       "label": "Bots",
-      "requests": 630,
-      "unique_ip_count": 306
+      "requests": 635,
+      "unique_ip_count": 310
     },
     {
       "label": "iOS",
-      "requests": 478,
+      "requests": 479,
       "unique_ip_count": 221
     },
     {
@@ -125,12 +125,12 @@
   "referrers": [
     {
       "label": "Direct / Unknown",
-      "requests": 10523,
-      "unique_ip_count": 1121
+      "requests": 10533,
+      "unique_ip_count": 1129
     },
     {
       "label": "Internal navigation",
-      "requests": 1292,
+      "requests": 1298,
       "unique_ip_count": 414
     },
     {
