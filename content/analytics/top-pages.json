@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T23:52:25.665474+00:00",
+  "generated_at": "2026-12-23T05:57:42.416221+00:00",
   "window_days": 30,
   "pages": [
     {
       "path": "/",
-      "requests": 3289
+      "requests": 3200
     },
     {
       "path": "/index.html",
@@ -20,7 +20,7 @@
     },
     {
       "path": "/myglu.php",
-      "requests": 27
+      "requests": 28
     },
     {
       "path": "/backup",
@@ -35,6 +35,10 @@
       "requests": 26
     },
     {
+      "path": "/simple.php",
+      "requests": 26
+    },
+    {
       "path": "/wordpress",
       "requests": 26
     },
@@ -43,12 +47,8 @@
       "requests": 26
     },
     {
-      "path": "/simple.php",
-      "requests": 25
-    },
-    {
       "path": "/sm.php",
-      "requests": 23
+      "requests": 24
     }
   ]
 }
