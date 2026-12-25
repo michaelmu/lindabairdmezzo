@@ -1,13 +1,7 @@
 {
-  "generated_at": "2026-12-24T21:17:19.798569+00:00",
+  "generated_at": "2026-12-25T01:24:11.840972+00:00",
   "window_days": 180,
   "days": [
-    {
-      "date": "2026-06-27",
-      "requests": 482,
-      "unique_ip_count": 56,
-      "bytes_served": 1826027
-    },
     {
       "date": "2026-06-28",
       "requests": 283,
@@ -1084,9 +1078,15 @@
     },
     {
       "date": "2026-12-24",
-      "requests": 795,
-      "unique_ip_count": 77,
-      "bytes_served": 2056631
+      "requests": 905,
+      "unique_ip_count": 87,
+      "bytes_served": 2720134
+    },
+    {
+      "date": "2026-12-25",
+      "requests": 11,
+      "unique_ip_count": 8,
+      "bytes_served": 126305
     }
   ]
 }
