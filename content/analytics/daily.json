@@ -1,13 +1,7 @@
 {
-  "generated_at": "2026-12-29T23:34:11.703079+00:00",
+  "generated_at": "2026-12-30T06:17:22.226064+00:00",
   "window_days": 180,
   "days": [
-    {
-      "date": "2026-07-02",
-      "requests": 242,
-      "unique_ip_count": 70,
-      "bytes_served": 1890278
-    },
     {
       "date": "2026-07-03",
       "requests": 646,
@@ -1087,6 +1081,12 @@
       "requests": 107,
       "unique_ip_count": 62,
       "bytes_served": 1796498
+    },
+    {
+      "date": "2026-12-30",
+      "requests": 107,
+      "unique_ip_count": 17,
+      "bytes_served": 675141
     }
   ]
 }

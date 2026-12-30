@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-29T23:34:25.718702+00:00",
+  "generated_at": "2026-12-30T06:17:35.421972+00:00",
   "window_days": 30,
   "pages": [
     {
       "path": "/",
-      "requests": 3301
-    },
-    {
-      "path": "/wp-content/plugins/hellopress/wp_filemanager.php",
-      "requests": 32
+      "requests": 3261
     },
     {
       "path": "/index.html",
       "requests": 31
     },
     {
+      "path": "/wp-content/plugins/hellopress/wp_filemanager.php",
+      "requests": 31
+    },
+    {
       "path": "/this_is_a_new_hello_world.php",
-      "requests": 30
+      "requests": 29
     },
     {
       "path": "/backup",
@@ -35,10 +35,6 @@
       "requests": 25
     },
     {
-      "path": "/simple.php",
-      "requests": 25
-    },
-    {
       "path": "/wordpress",
       "requests": 25
     },
@@ -47,8 +43,12 @@
       "requests": 25
     },
     {
-      "path": "/.git/config",
+      "path": "/simple.php",
       "requests": 24
+    },
+    {
+      "path": "/.git/config",
+      "requests": 23
     }
   ]
 }
