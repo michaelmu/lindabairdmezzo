@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T10:48:56.631082+00:00",
+  "generated_at": "2026-12-31T18:42:43.749826+00:00",
   "window_days": 30,
   "device_types": [
     {
       "label": "Desktop",
-      "requests": 4789,
-      "unique_ip_count": 825
+      "requests": 4863,
+      "unique_ip_count": 832
     },
     {
       "label": "Unknown",
@@ -14,13 +14,13 @@
     },
     {
       "label": "Mobile",
-      "requests": 698,
-      "unique_ip_count": 241
+      "requests": 711,
+      "unique_ip_count": 250
     },
     {
       "label": "Bots",
-      "requests": 654,
-      "unique_ip_count": 327
+      "requests": 658,
+      "unique_ip_count": 328
     },
     {
       "label": "Tablet",
@@ -31,8 +31,8 @@
   "browsers": [
     {
       "label": "Chrome",
-      "requests": 3843,
-      "unique_ip_count": 603
+      "requests": 3909,
+      "unique_ip_count": 606
     },
     {
       "label": "Unknown",
@@ -41,33 +41,33 @@
     },
     {
       "label": "Bots",
-      "requests": 654,
-      "unique_ip_count": 327
+      "requests": 658,
+      "unique_ip_count": 328
     },
     {
       "label": "Safari",
-      "requests": 513,
-      "unique_ip_count": 236
+      "requests": 524,
+      "unique_ip_count": 243
     },
     {
       "label": "Firefox",
-      "requests": 395,
-      "unique_ip_count": 104
+      "requests": 396,
+      "unique_ip_count": 105
     },
     {
       "label": "Edge",
-      "requests": 336,
+      "requests": 338,
       "unique_ip_count": 87
     },
     {
       "label": "Other",
-      "requests": 252,
-      "unique_ip_count": 132
+      "requests": 257,
+      "unique_ip_count": 137
     },
     {
       "label": "Opera",
-      "requests": 166,
-      "unique_ip_count": 48
+      "requests": 168,
+      "unique_ip_count": 49
     },
     {
       "label": "Samsung Internet",
@@ -78,8 +78,8 @@
   "operating_systems": [
     {
       "label": "Windows",
-      "requests": 3357,
-      "unique_ip_count": 481
+      "requests": 3425,
+      "unique_ip_count": 482
     },
     {
       "label": "Unknown",
@@ -88,13 +88,13 @@
     },
     {
       "label": "Bots",
-      "requests": 654,
-      "unique_ip_count": 327
+      "requests": 658,
+      "unique_ip_count": 328
     },
     {
       "label": "macOS",
-      "requests": 599,
-      "unique_ip_count": 148
+      "requests": 600,
+      "unique_ip_count": 149
     },
     {
       "label": "Linux",
@@ -103,18 +103,18 @@
     },
     {
       "label": "iOS",
-      "requests": 440,
-      "unique_ip_count": 204
+      "requests": 451,
+      "unique_ip_count": 211
     },
     {
       "label": "Other",
-      "requests": 300,
-      "unique_ip_count": 157
+      "requests": 305,
+      "unique_ip_count": 162
     },
     {
       "label": "Android",
-      "requests": 288,
-      "unique_ip_count": 66
+      "requests": 290,
+      "unique_ip_count": 68
     },
     {
       "label": "ChromeOS",
@@ -125,13 +125,13 @@
   "referrers": [
     {
       "label": "Direct / Unknown",
-      "requests": 7015,
-      "unique_ip_count": 1141
+      "requests": 7086,
+      "unique_ip_count": 1156
     },
     {
       "label": "Internal navigation",
-      "requests": 1287,
-      "unique_ip_count": 387
+      "requests": 1305,
+      "unique_ip_count": 391
     },
     {
       "label": "binance.com",
@@ -140,8 +140,8 @@
     },
     {
       "label": "google.com",
-      "requests": 51,
-      "unique_ip_count": 45
+      "requests": 52,
+      "unique_ip_count": 46
     },
     {
       "label": "facebook.com",
@@ -150,8 +150,8 @@
     },
     {
       "label": "lindabaird.com",
-      "requests": 2,
-      "unique_ip_count": 2
+      "requests": 3,
+      "unique_ip_count": 3
     },
     {
       "label": "linksdirectory.net",
