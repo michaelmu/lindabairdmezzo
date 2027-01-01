@@ -1,47 +1,7 @@
 {
-  "generated_at": "2027-01-01T08:14:01.086209+00:00",
+  "generated_at": "2027-01-01T16:41:39.897281+00:00",
   "window_hours": 48,
   "hours": [
-    {
-      "hour": "2026-12-30T09:00:00Z",
-      "requests": 1,
-      "unique_ip_count": 1
-    },
-    {
-      "hour": "2026-12-30T10:00:00Z",
-      "requests": 6,
-      "unique_ip_count": 3
-    },
-    {
-      "hour": "2026-12-30T11:00:00Z",
-      "requests": 101,
-      "unique_ip_count": 3
-    },
-    {
-      "hour": "2026-12-30T12:00:00Z",
-      "requests": 3,
-      "unique_ip_count": 2
-    },
-    {
-      "hour": "2026-12-30T13:00:00Z",
-      "requests": 1,
-      "unique_ip_count": 1
-    },
-    {
-      "hour": "2026-12-30T14:00:00Z",
-      "requests": 3,
-      "unique_ip_count": 1
-    },
-    {
-      "hour": "2026-12-30T15:00:00Z",
-      "requests": 0,
-      "unique_ip_count": 0
-    },
-    {
-      "hour": "2026-12-30T16:00:00Z",
-      "requests": 2,
-      "unique_ip_count": 1
-    },
     {
       "hour": "2026-12-30T17:00:00Z",
       "requests": 19,
@@ -239,8 +199,48 @@
     },
     {
       "hour": "2027-01-01T08:00:00Z",
-      "requests": 4,
+      "requests": 6,
+      "unique_ip_count": 2
+    },
+    {
+      "hour": "2027-01-01T09:00:00Z",
+      "requests": 0,
+      "unique_ip_count": 0
+    },
+    {
+      "hour": "2027-01-01T10:00:00Z",
+      "requests": 5,
+      "unique_ip_count": 3
+    },
+    {
+      "hour": "2027-01-01T11:00:00Z",
+      "requests": 3,
+      "unique_ip_count": 2
+    },
+    {
+      "hour": "2027-01-01T12:00:00Z",
+      "requests": 5,
+      "unique_ip_count": 4
+    },
+    {
+      "hour": "2027-01-01T13:00:00Z",
+      "requests": 2,
       "unique_ip_count": 1
+    },
+    {
+      "hour": "2027-01-01T14:00:00Z",
+      "requests": 30,
+      "unique_ip_count": 8
+    },
+    {
+      "hour": "2027-01-01T15:00:00Z",
+      "requests": 4,
+      "unique_ip_count": 3
+    },
+    {
+      "hour": "2027-01-01T16:00:00Z",
+      "requests": 3,
+      "unique_ip_count": 2
     }
   ]
 }
